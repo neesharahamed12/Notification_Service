@@ -1,0 +1,10 @@
+/* Make navigation buttons light gray */
+.swiper-button-prev,
+.swiper-button-next {
+  color: #d1d5db; /* Tailwind gray-300 */
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  color: #ffffff; /* On hover, white */
+}
